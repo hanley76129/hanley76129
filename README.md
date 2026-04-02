@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Hanley
 
-<!--
-**hanley76129/hanley76129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at SJSU graduating 2027. I work on embedded 
+firmware, robotics systems, and hardware projects.
 
-Here are some ideas to get you started:
+## What I build
+- Bare-metal C/C++ firmware for STM32 and ESP32 microcontrollers
+- Real-time systems using FreeRTOS
+- Sensor drivers and communication protocol implementations (I2C, CAN, UART)
+- FPGA designs in Verilog on Basys 3
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+- Hub-board firmware for SJSU Robotics University Rover Challenge
+- Embedded systems coursework in Computer Engineering at SJSU
+
+## Tech
+C/C++ · STM32 · ESP32 · FreeRTOS · Verilog · I2C · CAN · UART · 
+CMake · KiCad · Linux
